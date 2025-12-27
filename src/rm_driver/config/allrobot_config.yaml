@@ -1,0 +1,36 @@
+right_arm/right_rm_driver:
+  ros__parameters:
+    # robot param
+    arm_ip: "192.168.12.19"
+    tcp_port: 8080
+
+    arm_type: "RM_65"
+    arm_dof: 6
+
+    udp_ip: "192.168.12.101"
+    udp_port: 8089
+    udp_cycle: 5
+    udp_force_coordinate: 0
+    udp_hand: true
+    udp_arm_current_status: true
+    udp_joint_speed_state: true
+    arm_joints: ["right_joint_1", "right_joint_2", "right_joint_3", "right_joint_4", "right_joint_5", "right_joint_6"]
+
+
+left_arm/left_rm_driver:
+  ros__parameters:
+    # robot param
+    arm_ip: "192.168.12.20"
+    tcp_port: 8080
+
+    arm_type: "RM_65"
+    arm_dof: 6
+
+    udp_ip: "192.168.12.102"
+    udp_port: 8090
+    udp_cycle: 5
+    udp_force_coordinate: 0
+    udp_hand: true
+    udp_arm_current_status: true
+    udp_joint_speed_state: true
+    arm_joints: ["left_joint_1", "left_joint_2", "left_joint_3", "left_joint_4", "left_joint_5", "left_joint_6"]
